@@ -3,6 +3,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     url: "https://luca-demma.github.io/",
+    googleVerification: "Tm1ymk3z3qpkk3xVcAoZ8mGiRfFALWGkr9ITViqYZQw",
     title: "LD’s Brain Dump",
     description: "An unhealthy need to understand how things work",
     author: "Luca Demma",
